@@ -21,18 +21,13 @@ re-export its names:
 
 ## Installation
 
-The package is not registered yet. If you use one of the transform packages
-above, follow its installation instructions; they install this package too.
-To work with the interface alone, clone it and develop it into your
-environment:
-
-```bash
-git clone https://github.com/hakkelt/AbstractMultiscaleTransforms.jl AbstractMultiscaleTransforms
-```
+AbstractMultiscaleTransforms.jl is registered in the General registry. The
+transform packages above install it as a dependency; to work with the
+interface alone, add it to your environment:
 
 ```julia
 using Pkg
-Pkg.develop(path = "AbstractMultiscaleTransforms")
+Pkg.add("AbstractMultiscaleTransforms")
 ```
 
 ## Example

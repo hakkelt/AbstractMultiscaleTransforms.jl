@@ -1,7 +1,8 @@
 # AbstractMultiscaleTransforms.jl
 
 [![CI](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl/actions/workflows/CI.yml)
-[![Documentation](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl/actions/workflows/documentation.yml/badge.svg)](https://hakkelt.github.io/AbstractMultiscaleTransforms.jl/dev/)
+[![Documentation (stable)](https://img.shields.io/badge/docs-stable-blue.svg)](https://hakkelt.github.io/AbstractMultiscaleTransforms.jl/stable/)
+[![Documentation (dev)](https://img.shields.io/badge/docs-dev-blue.svg)](https://hakkelt.github.io/AbstractMultiscaleTransforms.jl/dev/)
 [![Lint](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl/actions/workflows/lint.yml/badge.svg)](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl/actions/workflows/lint.yml)
 [![code style: runic](https://img.shields.io/badge/code_style-%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%81%E1%9A%B2-black)](https://github.com/fredrikekre/Runic.jl)
 
@@ -18,17 +19,13 @@ re-export its names:
 
 ## Installation
 
-The package is not registered yet. The transform packages above install it as
-a dependency; follow their instructions. To work with the interface alone,
-clone it and develop it into your environment:
-
-```bash
-git clone https://github.com/hakkelt/AbstractMultiscaleTransforms.jl AbstractMultiscaleTransforms
-```
+AbstractMultiscaleTransforms.jl is registered in the General registry. The
+transform packages above install it as a dependency; to work with the
+interface alone, add it to your environment:
 
 ```julia
 using Pkg
-Pkg.develop(path = "AbstractMultiscaleTransforms")
+Pkg.add("AbstractMultiscaleTransforms")
 ```
 
 ## Example
